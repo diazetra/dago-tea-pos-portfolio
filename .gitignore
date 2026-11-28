@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local preview & browser profiles
+_edge_profile*/
+*.log
+node_modules/
+
+# Local secrets / environment overrides
+.env
+.env.*
+.clasp.json
+.netlify/

@@ -1,0 +1,16 @@
+{
+  "name": "dago-tea-pos",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "10-module POS, kitchen display, 40-ingredient HPP calculator, and period reporting web app built on Google Apps Script, Google Sheets, and PWA.",
+  "scripts": {
+    "build": "node scripts/build-apps-script.mjs && node scripts/build-demo.mjs",
+    "test": "node tests/verify_pos_webapp.mjs && node tests/verify_10sheet_vm.mjs && node tests/verify_sidebar.mjs && node tests/verify_sanitization.mjs",
+    "test:security": "node tests/verify_sanitization.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
